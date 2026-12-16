@@ -1,5 +1,5 @@
 # kubekeyboard
-100% locally-hosted, open-source musical keyboard, played from a PC keyboard 🎹✨
+100% locally-hosted, open-source musical keyboard, played from a PC keyboard ⌨️🎹✨
 
 ## Features
 1. Keyboard-playable keyboard with 20+ instruments to choose from (acoustic, synths, leads, bass)
